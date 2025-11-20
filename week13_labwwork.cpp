@@ -102,7 +102,6 @@ void mergeSorted(const int*a,int n,const int*b,int m,int*out) {
     while (j<m) {*pout = *pb; pb++;pout++; j++;}
 }
 int main(){
-/*
     //Problem1
     int a;
     cin >> a;
@@ -192,7 +191,7 @@ int a9;
     }
     avg (a91, a9, &avgr);
     cout << avgr << endl;
-*/
+
     //Problem10
 int a10;
     cin >> a10;
